@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício 3 - Cadastro</title>
+
+    <style>
+
+        body {
+            margin: 30px;
+        }
+
+        fieldset {
+            border: 5px solid rgb(7, 166, 7);
+            padding: 15px;
+        }
+
+        legend {
+            font-weight: bold;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <form>
+
+        <fieldset>
+            <legend>Informações Pessoais</legend>
+
+            Nome:
+            <input type="text" id="nome" name="nome" size="40">
+            <br><br>
+
+            Endereço:
+            <input type="text" id="endereco" name="endereco" size="35">
+            <br><br>
+
+            Cidade:
+            <input type="text" id="cidade" name="cidade">
+
+            Estado:
+            <select id="estado" name="estado">
+                <option>SP</option>
+                <option>RJ</option>
+                <option>MG</option>
+                <option>PR</option>
+            </select>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+
+            <legend>Informações Profissionais</legend>
+
+            Área do Cargo<br>
+
+            <input type="radio" name="cargo" value="gerencia">
+            Gerência
+
+            <input type="radio" name="cargo" value="financeiro">
+            Financeiro
+
+            <input type="radio" name="cargo" value="recepcao">
+            Recepção
+
+            <input type="radio" name="cargo" value="administrativo">
+            Administrativo
+
+            <input type="radio" name="cargo" value="juridico">
+            Jurídico
+
+            <br><br>
+
+            Áreas de Interesse<br>
+
+            <input type="checkbox" name="interesse" value="computacao">
+            Computação
+
+            <input type="checkbox" name="interesse" value="biologia">
+            Biologia
+
+            <input type="checkbox" name="interesse" value="meio_ambiente">
+            Meio Ambiente
+
+            <input type="checkbox" name="interesse" value="engenharia">
+            Engenharia
+
+            <input type="checkbox" name="interesse" value="historia">
+            História
+
+            <br><br>
+
+            Resumo Profissional<br>
+
+            <textarea id="curriculo" name="curriculo" rows="7" cols="50"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Enviar Cadastro">
+
+        <input type="reset" value="Apagar">
+
+    </form>
+
+    <br><br>
+
+    <a href="atividade2.html">Voltar ao Exercício 2</a>
+
+</body>
+
+</html>
